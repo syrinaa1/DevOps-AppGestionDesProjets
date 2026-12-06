@@ -1,0 +1,3 @@
+# Seul le jar construit par Maven est envoyé au build Docker
+*
+!target/backend-*.jar

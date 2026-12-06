@@ -1,0 +1,4 @@
+# Seuls la config nginx et le build Angular sont envoyés au build Docker
+*
+!nginx.conf
+!dist/frontend/browser
