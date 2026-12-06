@@ -92,9 +92,9 @@ cd backend
 mvn spring-boot:run
 ```
 
-Le backend démarre sur **http://localhost:8080**
+Le backend démarre sur **http://localhost:8089** (le port 8080 est réservé à Jenkins)
 
-Pour vérifier : ouvrir `http://localhost:8080/entreprise/all` → doit retourner `[]`
+Pour vérifier : ouvrir `http://localhost:8089/entreprise/all` → doit retourner `[]`
 
 ### 2. Frontend — Angular
 
