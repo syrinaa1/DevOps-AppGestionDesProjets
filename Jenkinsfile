@@ -2,9 +2,8 @@
 //
 // Prérequis côté Jenkins :
 //   - Outils déclarés (Manage Jenkins > Tools) : Maven "M3", JDK "JDK21"
-//   - Node.js 20+ et npm dans le PATH de l'utilisateur jenkins
-//     (ou plugin NodeJS : ajouter  nodejs 'Node20'  dans le bloc tools)
-//   - Plugins : SonarQube Scanner, JaCoCo
+//   - Plugin NodeJS avec un outil "Node24" (NodeJS 24.15+, exigé par Angular 22)
+//   - Plugins : SonarQube Scanner, JaCoCo, NodeJS
 //   - Serveur SonarQube déclaré sous le nom "SonarQube" (Manage Jenkins > System),
 //     avec un webhook SonarQube vers http://<jenkins>:8080/sonarqube-webhook/
 //   - Docker accessible par l'utilisateur jenkins (groupe docker)
@@ -16,6 +15,7 @@ pipeline {
     tools {
         maven 'M3'
         jdk 'JDK21'
+        nodejs 'Node24'
     }
 
     options {
